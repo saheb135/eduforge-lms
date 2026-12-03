@@ -236,4 +236,4 @@ Open http://localhost:5173
 
 ---
 
-Built by [Your Name] — Final Year B.Tech CSE Project
+Built by Supratim Bhattacherjee — Final Year B.Tech CSE Project
